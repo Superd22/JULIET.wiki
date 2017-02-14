@@ -24,4 +24,4 @@ Q.G de developement pour la V3 de JULIET.
  [0032]: https://github.com/Superd22/JULIET/issues/32
  [0033]: https://github.com/Superd22/JULIET/issues/33
 
- [MDTAG]: https://github.com/Superd22/JULIET/blob/master/src/app/tags/readme.md
+ [MDTAG]: https://github.com/Superd22/JULIET/wiki/T.A.G.S
