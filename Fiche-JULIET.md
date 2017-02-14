@@ -1,0 +1,1 @@
+La fiche juliet est l'élément central résumant les informations autour d'un joueur en particulier.
