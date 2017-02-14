@@ -1,4 +1,5 @@
-Bien qu'il n'existe pas encore de "Q.G Permission" permettant de voir les permissions/droits de chacun sur JULIET, la V3 propose dors et déjà une approche plus granulaire des permissions que la v2, qui se limitait a du "tout ou rien".
+Bien qu'il n'existe pas encore de "Q.G Permission" permettant de voir les permissions/droits de chacun sur JULIET, la V3 propose dors et déjà une approche plus granulaire des permissions que la v2, qui se limitait à du "tout ou rien".
+Vous trouverez ci-dessous la liste complètes des permissions existante.
 
 #Listes des permissions
 
