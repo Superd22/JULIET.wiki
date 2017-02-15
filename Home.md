@@ -10,9 +10,9 @@ Q.G de developement pour la V3 de JULIET.
 | Fiche JULIET     |                             Started |            - |    [#12][0012] |
 | Groupes          |                             Started |            - |    [#33][0033] |
 | Calendrier       |                             Started |            - |    [#32][0032] |
-| Teamspeak        |                             Started |            - |    [#36][0036] |
+| Teamspeak        |                             Started |            - |              - |
 | Spectrum         |                         Not Started |            - |              - |
-| Ships            |                         Not Started |            - |              - |
+| Ships            |                         Not Started |            - |    [#36][0036] |
 | Notifications    |                         Not Started |            - |              - |
 | Statistiques     |                         Not Started |            - |              - |
 | Récompense       |                         Not Started |            - |              - |
