@@ -6,9 +6,9 @@ Q.G de developement pour la V3 de JULIET.
 | Feature          | Status                              | Docs         | Issue          |
 |------------------|-------------------------------------|--------------|----------------|
 | T.A.G.S          |                            RC1 (V3) | [README][MDTAG] |    [#02][0002] |
-| Accueil          |                             Started |            - |    [#11][0011] |
-| Ships            |                             Started |            - |    [#36][0036] |
-| Fiche Administrative |                         Started |            - |    [#12][0012] |
+| Accueil          |                            RC1 (V3) |            - |    [#11][0011] |
+| Ships            |                            RC1 (V3) |            - |    [#36][0036] |
+| Fiche Administrative |                        RC0 (V3) |            - |    [#12][0012] |
 | Groupes          |                             Started |            - |    [#33][0033] |
 | Calendrier       |                             Started |            - |    [#32][0032] |
 | Teamspeak        |                             Started |            - |              - |
