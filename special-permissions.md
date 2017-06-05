@@ -26,6 +26,7 @@ Vous trouverez ci-dessous la liste complètes des permissions existante.
 ## Rangs
 
 ## Vaisseaux
+- `USER_CAN_EDIT_SHIP(user, ship)` peut modifier (pas supprimer) un vaisseau donné 
 - `USER_CAN_ADMIN_SHIP_TYPES(user)` peut modifier/ajouter/supprimer les types de vaisseaux
 - `USER_CAN_ADMIN_SHIP_TYPES_VARIANTS(user)` peut modifier/ajouter/supprimer des variantes aux types de vaisseaux
 - `USER_CAN_EDIT_VARIANTS(user, shipModel)` peut modifier/ajouter/supprimer des variantes à ce type de vaisseau 
