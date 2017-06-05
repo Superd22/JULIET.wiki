@@ -17,11 +17,18 @@ Vous trouverez ci-dessous la liste complètes des permissions existante.
 - `USER_CAN_ADMIN_EVENT(event)` peut modifier/gérer l'event en question
 
 ## Tags
-- `USER_CAN_ADMIN_TAG(tag)` peux modifier / affecter / désaffecter le tag en question
+- `USER_CAN_ADMIN_TAG(user, tag)` peux modifier / affecter / désaffecter le tag en question
+- `USER_CAN_GIVE_TAG_TO_USER(user, tag, target_user)` user peux donner le tag à target_user
+- `USER_CAN_GIVE_TAG_TO_SHIP(user, tag, target_ship)` user peux donner le tag à target_ship
+- `USER_CAN_GIVE_TAG_TO_SHIP_MODEL(user, tag, target_ship_model)` user peux donner le tag à target_ship_model
+- `USER_CAN_GIVE_TAG_TO_SHIP_TEMPLATE(user, tag, target_ship_template)` user peux donner le tag à target_ship_template
 
 ## Rangs
 
 ## Vaisseaux
+- `USER_CAN_ADMIN_SHIP_TYPES(user)` peut modifier/ajouter/supprimer les types de vaisseaux
+- `USER_CAN_ADMIN_SHIP_TYPES_VARIANTS(user)` peut modifier/ajouter/supprimer des variantes aux types de vaisseaux
+- `USER_CAN_EDIT_VARIANTS(user, shipModel)` peut modifier/ajouter/supprimer des variantes à ce type de vaisseau 
 
 ## Administration
 - `USER_IS_ADMIN(user)` user est un admin 
